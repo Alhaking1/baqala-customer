@@ -1,0 +1,16 @@
+{
+  "merchant": {
+    "version_code": 6,
+    "version_name": "1.0.5",
+    "apk_url": "https://raw.githubusercontent.com/Alhaking1/baqala-customer/main/app-release.apk",
+    "release_notes": "إصدار 1.0.5 ✨: حجم مضغوط فائق السرعة (حوالي 4 ميجا)، مزامنة مضمونة لكل الأصناف ومنع حذف أي صنف حقيقي، وتحديث خلفي ذكي.",
+    "is_mandatory": true
+  },
+  "customer": {
+    "version_code": 6,
+    "version_name": "1.0.5",
+    "apk_url": "https://raw.githubusercontent.com/Alhaking1/baqala-customer/main/customer-release.apk",
+    "release_notes": "إصدار 1.0.5 ✨: حجم خفيف جداً (3 ميجا)، إظهار الدين أعلى الشاشة بجانب اسم البقالة، وحل مشكلة اختفاء الأصناف عند التنقل.",
+    "is_mandatory": false
+  }
+}
