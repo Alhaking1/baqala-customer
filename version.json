@@ -1,0 +1,16 @@
+{
+  "merchant": {
+    "version_code": 8,
+    "version_name": "1.0.7",
+    "apk_url": "https://raw.githubusercontent.com/Alhaking1/baqala-customer/main/app-release.apk",
+    "release_notes": "إصدار 1.0.7 ✨: ميزة الجرد الفعلي الذكي (مسح باركود أو بحث بالاسم + حساب المتبقي والقيمة الإجمالية والتحديث الفوري)، مع واجهة متناسقة بالوضع الليلي وشارات الطلبات والنواقص.",
+    "is_mandatory": true
+  },
+  "customer": {
+    "version_code": 8,
+    "version_name": "1.0.7",
+    "apk_url": "https://raw.githubusercontent.com/Alhaking1/baqala-customer/main/customer-release.apk",
+    "release_notes": "إصدار 1.0.7 ✨: إظهار الدين أعلى الشاشة بجانب اسم البقالة وحجم خفيف فائق السرعة.",
+    "is_mandatory": false
+  }
+}
